@@ -16,17 +16,17 @@ No bundler or npm dependencies are required. With Node.js installed:
 
 ```sh
 npx wrangler login
-npx wrangler pages project create otara-shows-groove
-npx wrangler pages deploy . --project-name otara-shows-groove
+npx wrangler pages project create groove
+npx wrangler pages deploy . --project-name groove
 ```
 
-`wrangler.toml` sets the Pages output directory to the project root. `_redirects` maps `/` to `index.html`; `_headers` sets security headers and revalidation/cache policy. Verify the deployed `https://otara-shows-groove.pages.dev/`, `/robots.txt`, and `/sitemap.xml`, then configure a custom domain and update canonical/OG URLs in `index.html`, `robots.txt`, and `sitemap.xml` if needed. The policy retains inline script/style allowances because the legacy app uses inline event handlers and style attributes.
+`wrangler.toml` sets the Pages output directory to the project root. This is a static site, so there is no separate build step; Pages serves `index.html` at `/`. `_headers` sets security headers and revalidation/cache policy. Verify the deployed `https://groove.pages.dev/`, `/robots.txt`, and `/sitemap.xml`, then configure a custom domain and update canonical/OG URLs in `index.html`, `robots.txt`, and `sitemap.xml` if needed. The policy retains inline script/style allowances because the app uses inline event handlers and style attributes.
 
 `npm run build` is not applicable: this is a static app with no package manifest, compiler, or dependency graph. Validate by serving over HTTP(S), testing offline reload after the first successful visit, and checking desktop/mobile browsers.
 
 ## Product scope and limitations
 
-This is a static, single-device media library, not a multi-user service. It has no server-side account, inventory module, authentication/RBAC, remote sync, analytics, or server backup. The sample background video is externally hosted; the app remains usable without it. Replace the Pages hostname metadata with the actual hostname after project creation.
+This is a static, single-device media library, not a multi-user service. It has no server-side account, inventory module, authentication/RBAC, remote sync, analytics, or server backup. The sample background video is externally hosted; the app remains usable without it. The canonical hostname currently targets `groove.pages.dev`; update it if a custom domain is configured.
 
 ## Brand contact
 
