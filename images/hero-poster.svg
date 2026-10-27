@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#162b4d"/>
+      <stop offset=".52" stop-color="#141d38"/>
+      <stop offset="1" stop-color="#241523"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#c9a84c" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#c9a84c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#night)" d="M0 0h1600v900H0z"/>
+  <ellipse cx="1170" cy="330" rx="490" ry="390" fill="url(#glow)"/>
+  <path d="M0 670c190-95 334-114 520-28s331 83 500-12 340-113 580-7v277H0z" fill="#0b132b" fill-opacity=".46"/>
+  <g fill="#e8d08a" fill-opacity=".48">
+    <path d="M250 604h18v104h-18zm46-44h18v148h-18zm46 25h18v123h-18zm46-90h18v213h-18zm46 48h18v165h-18zm46 30h18v135h-18zm46-70h18v205h-18zm46 45h18v160h-18zm46 26h18v134h-18zm46-100h18v234h-18zm46 42h18v192h-18zm46 21h18v171h-18z"/>
+  </g>
+</svg>

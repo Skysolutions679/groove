@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://otara-shows-groove.pages.dev/sitemap.xml
